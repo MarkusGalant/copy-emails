@@ -81,6 +81,8 @@ npm run dev
 | `npm run build` | Builds the extension into `dist` |
 | `npm test` | Runs the tests |
 | `npm run test:watch` | Reruns the tests on every change |
+| `npm run lint` | Checks the code with ESLint and Prettier |
+| `npm run format` | Fixes lint problems where possible and formats the code |
 | `npm run package` | Tests, builds and creates `copy-emails.zip` for the Chrome Web Store (macOS or Linux) |
 
 ### Project structure

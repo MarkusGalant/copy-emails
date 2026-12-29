@@ -8,7 +8,7 @@ const $ = (selector) => document.querySelector(selector);
 const listed = () => [...document.querySelectorAll(".email")].map((node) => node.textContent);
 const row = (email) =>
   [...document.querySelectorAll(".copy, li")].find(
-    (item) => item.querySelector(".email").textContent === email
+    (item) => item.querySelector(".email").textContent === email,
   );
 
 let stored;

@@ -46,7 +46,7 @@ function remove(email) {
       spellcheck="false"
       :placeholder="t('addLabel')"
       :aria-label="t('addLabel')"
-    >
+    />
     <button class="add">{{ t("add") }}</button>
   </form>
 </template>

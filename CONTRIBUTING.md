@@ -11,7 +11,7 @@ Include your Chrome version, your operating system, and the steps that cause the
 1. Run `npm ci`, then `npm run dev`.
 2. Load the `dist` folder in `chrome://extensions`, as described in the [README](README.md#installation).
 3. Add or update a test in `tests` when behavior changes.
-4. Run `npm test` and `npm run build` before you open the pull request.
+4. Run `npm run format`, `npm run lint`, `npm test` and `npm run build` before you open the pull request.
 
 Two rules to keep in mind:
 
