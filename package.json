@@ -1,0 +1,27 @@
+{
+  "name": "copy-emails",
+  "description": "Chrome extension that copies your own email addresses in one click",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vite build",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "package": "npm test && npm run build && rm -f copy-emails.zip && cd dist && zip -qr ../copy-emails.zip *"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.1.2",
+    "jsdom": "^31.3.0",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@lucide/vue": "^1.96.0",
+    "vue": "^3.5.48"
+  }
+}

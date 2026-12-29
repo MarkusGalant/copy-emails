@@ -1,0 +1,34 @@
+{
+  "language": {
+    "message": "en"
+  },
+  "name": {
+    "message": "CopyEmails"
+  },
+  "description": {
+    "message": "Click the icon, pick one of your emails, and it's copied."
+  },
+  "copied": {
+    "message": "Copied"
+  },
+  "failed": {
+    "message": "Couldn't copy"
+  },
+  "empty": {
+    "message": "No emails yet. Right-click the CopyEmails icon and choose Options to add one."
+  },
+  "add": {
+    "message": "Add"
+  },
+  "addLabel": {
+    "message": "Add another email"
+  },
+  "remove": {
+    "message": "Remove $EMAIL$",
+    "placeholders": {
+      "email": {
+        "content": "$1"
+      }
+    }
+  }
+}

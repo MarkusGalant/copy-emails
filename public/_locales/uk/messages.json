@@ -1,0 +1,34 @@
+{
+  "language": {
+    "message": "uk"
+  },
+  "name": {
+    "message": "CopyEmails"
+  },
+  "description": {
+    "message": "Натисніть іконку, виберіть свій емейл, і він уже скопійований."
+  },
+  "copied": {
+    "message": "Скопійовано"
+  },
+  "failed": {
+    "message": "Не вдалося скопіювати"
+  },
+  "empty": {
+    "message": "Емейлів ще немає. Щоб додати, натисніть іконку CopyEmails правою кнопкою і виберіть «Параметри»."
+  },
+  "add": {
+    "message": "Додати"
+  },
+  "addLabel": {
+    "message": "Додати інший емейл"
+  },
+  "remove": {
+    "message": "Прибрати $EMAIL$",
+    "placeholders": {
+      "email": {
+        "content": "$1"
+      }
+    }
+  }
+}
